@@ -1,0 +1,6 @@
+{
+  "name": "Thought Leak Auditor",
+  "description": "Strict reasoning audit system that detects logical gaps, missing assumptions, and hallucination risk in AI-generated outputs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
