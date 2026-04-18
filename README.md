@@ -20,7 +20,7 @@ Trust your AI, but verify its reasoning. Thought Leak Auditor is an enterprise-g
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/thought-leak-auditor.git
+   git clone https://github.com/Himani51/thought-leak-auditor.git
    cd thought-leak-auditor
    ```
 
